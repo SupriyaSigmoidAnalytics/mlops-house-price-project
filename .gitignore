@@ -1,1 +1,6 @@
 /metrics.json
+mvenv/
+mlruns/
+*.joblib
+*.pkl
+*.dylib
