@@ -1,0 +1,22 @@
+schema: '2.0'
+stages:
+  train_model:
+    cmd: python src/models/train.py
+    deps:
+    - path: data/house_prices.csv
+      hash: md5
+      md5: 939d6ee6bf081b83dc14f5c46527f208
+      size: 1895148
+    - path: src/models/train.py
+      hash: md5
+      md5: 78a34e45664d65c45a6ffc057d24c927
+      size: 2289
+    outs:
+    - path: metrics.json
+      hash: md5
+      md5: 0a03c1ef662f9713ccd7c086396e302d
+      size: 26
+    - path: models/model.pkl
+      hash: md5
+      md5: b0c5ecb1673526084392d30917cf3c2a
+      size: 1017

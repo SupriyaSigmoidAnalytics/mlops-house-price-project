@@ -4,6 +4,7 @@ from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error
 import joblib
 import os
+import json
 
 
 # -----------------------------
@@ -52,8 +53,8 @@ def save_model(model, path):
 # -----------------------------
 def main():
 
-    DATA_PATH = "data/house_prices.csv"     # dataset created in Step 3
-    MODEL_PATH = "models/house_price_model.pkl"
+    DATA_PATH = "data/house_prices.csv"     
+    MODEL_PATH = "models/model.pkl"
 
     # Load data
     print("📥 Loading dataset...")
@@ -72,8 +73,20 @@ def main():
     # Evaluate
     print("📊 Evaluating model...")
     preds = model.predict(X_test)
+
+    # Compute MAE
     mae = mean_absolute_error(y_test, preds)
-    print(f"✅ Model MAE: {mae:.4f}")
+    print(f"Model MAE: {mae:.4f}")
+
+    # ------------------------------------
+    # SAVE METRICS
+    # ------------------------------------
+    metrics = {"mae": float(mae)}
+
+    with open("metrics.json", "w") as f:
+        json.dump(metrics, f)
+
+    print("📄 Metrics saved to metrics.json")
 
     # Save model
     print("💾 Saving model...")

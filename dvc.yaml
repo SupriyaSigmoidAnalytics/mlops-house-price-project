@@ -1,0 +1,9 @@
+stages:
+  train_model:
+    cmd: python src/models/train.py
+    deps:
+    - data/house_prices.csv
+    - src/models/train.py
+    outs:
+    - metrics.json
+    - models/model.pkl
