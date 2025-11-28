@@ -1,0 +1,10 @@
+artifact_location: file:///Users/sv-mac-313/Documents/mlops_house_price_project/mlruns/617302789681037317/models/m-8e310b75e33942fa8b3ee7e230e02b26/artifacts
+creation_timestamp: 1764316709848
+experiment_id: '617302789681037317'
+last_updated_timestamp: 1764316712783
+model_id: m-8e310b75e33942fa8b3ee7e230e02b26
+model_type: null
+name: model
+source_run_id: 0449b3df223246d7aeaad6305d8918e3
+status: 2
+status_message: null
