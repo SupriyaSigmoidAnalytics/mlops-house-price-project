@@ -4,3 +4,4 @@ mlruns/
 *.joblib
 *.pkl
 *.dylib
+/mlruns
